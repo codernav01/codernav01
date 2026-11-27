@@ -10,7 +10,7 @@ I turn messy business data into validated metrics, structured analysis, and deci
 <a href="https://www.linkedin.com/in/navjot-singh-068a52233/">LinkedIn</a> •
 <a href="https://codernav01.github.io/">Portfolio</a> •
 <a href="https://medium.com/@codecosmosbynav">Medium</a> •
-<a href="mailto:codernav01@gmail.com">Email</a>
+<a href="mailto:navjotaroundai@gmail.com">Email</a>
 </p>
 
 <p align="center"><b>Open to Data Analyst / Analytics opportunities | India / Remote</b></p>
