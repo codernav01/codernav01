@@ -8,7 +8,6 @@ I turn messy business data into validated metrics, structured analysis, and deci
 
 <p align="center">
 <a href="https://www.linkedin.com/in/navjot-singh-068a52233/">LinkedIn</a> •
-<a href="https://codernav01.github.io/">Portfolio</a> •
 <a href="https://medium.com/@codecosmosbynav">Medium</a> •
 <a href="mailto:navjotaroundai@gmail.com">Email</a>
 </p>
